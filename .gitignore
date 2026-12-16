@@ -1,0 +1,15 @@
+# OS / CircuitPython drive metadata
+.fseventsd/
+.metadata_never_index
+.Trash-*
+.Trashes
+.Spotlight-V100
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python / editor artifacts
+__pycache__/
+*.pyc
+.vscode/
+.idea/
